@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://astrovayu.github.io/Vayu-Games/sitemap.xml
