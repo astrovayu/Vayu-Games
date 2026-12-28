@@ -1,0 +1,5 @@
+Contact: https://github.com/astrovayu/Vayu-Games/security/advisories/new
+Contact: https://wa.me/918938849885
+Expires: 2027-12-28T00:00:00.000Z
+Preferred-Languages: en, hi
+Canonical: https://astrovayu.github.io/Vayu-Games/.well-known/security.txt
