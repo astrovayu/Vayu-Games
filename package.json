@@ -1,0 +1,11 @@
+{
+  "name": "vayu-games",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vayu Games by AstroVayu. The game ships as one built index.html; this file only lists the two libraries built into it so GitHub can warn about known security problems.",
+  "license": "SEE LICENSE IN LICENSE",
+  "dependencies": {
+    "cannon-es": "0.20.0",
+    "three": "0.160.0"
+  }
+}
